@@ -1,0 +1,22 @@
+{
+  "minutes_before": 5,
+  "message": "QRコードを読んでください",
+  "schedule": {
+    "monday": [
+      { "time": "09:00", "name": "1限: 情報基礎" },
+      { "time": "10:40", "name": "2限: 英語" }
+    ],
+    "tuesday": [
+      { "time": "13:10", "name": "3限: 統計学" }
+    ],
+    "wednesday": [
+      { "time": "09:00", "name": "1限: プログラミング演習" }
+    ],
+    "thursday": [],
+    "friday": [
+      { "time": "14:50", "name": "4限: ゼミ" }
+    ],
+    "saturday": [],
+    "sunday": []
+  }
+}
