@@ -3,18 +3,18 @@
   "message": "QRコードを読んでください",
   "schedule": {
     "monday": [
-      { "time": "09:00", "name": "1限: 情報基礎" },
-      { "time": "10:40", "name": "2限: 英語" }
+      { "time": "09:00", "name": "1限: " },
+      { "time": "10:40", "name": "2限: " }
     ],
     "tuesday": [
-      { "time": "13:10", "name": "3限: 統計学" }
+      { "time": "13:10", "name": "3限: " }
     ],
     "wednesday": [
-      { "time": "09:00", "name": "1限: プログラミング演習" }
+      { "time": "09:00", "name": "1限: " }
     ],
     "thursday": [],
     "friday": [
-      { "time": "14:50", "name": "4限: ゼミ" }
+      { "time": "14:50", "name": "4限: " }
     ],
     "saturday": [],
     "sunday": []
